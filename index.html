@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Durgasish Dalai — Senior SRE / DevOps Engineer</title>
+  <meta name="description" content="Senior Site Reliability Engineer with 12 years of experience running high-availability data platforms on AWS, GCP and on-prem. Kubernetes, Terraform, Kafka, Bigtable, and AI-assisted operations with MCP.">
+  <meta property="og:title" content="Durgasish Dalai — Senior SRE / DevOps Engineer">
+  <meta property="og:description" content="Zero-downtime migrations, calm incident command, and automation that removes toil.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/profile.webp">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    const t = localStorage.getItem("theme");
+    if (t) document.documentElement.dataset.theme = t;
+  </script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="grain"></div>
+
+<header class="nav">
+  <div class="nav-pill">
+    <a class="brand" href="#top">DD</a>
+    <a class="lnk" href="#impact">Impact</a>
+    <a class="lnk" href="#skills">Skills</a>
+    <a class="lnk" href="#experience">Experience</a>
+    <a class="lnk keep" href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle theme">◐</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-top:130px">
+    <div class="wrap">
+      <div>
+        <span class="badge reveal"><span class="dot"></span> Open to senior SRE / DevOps roles</span>
+        <h1 class="reveal" style="--d:.08s">Durgasish<br><span class="grad">Dalai.</span></h1>
+        <div class="role reveal" style="--d:.16s"><span id="typed"></span><span class="caret"></span></div>
+        <p class="lead reveal" style="--d:.24s">I keep platforms that 300+ manufacturing sites depend on running, and I build the automation that stops the same incident from happening twice.</p>
+        <div class="cta reveal" style="--d:.32s">
+          <a class="btn primary" href="mailto:durgasish.dalai@gmail.com">Get in touch</a>
+          <a class="btn" href="assets/Durgasish_Dalai-Resume.docx" download>Résumé ↓</a>
+          <a class="btn" href="https://linkedin.com/in/durgasishdalai" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="https://github.com/durgasishdalai" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="photo reveal" style="--d:.2s" id="photo">
+        <div class="glow"></div>
+        <div class="ring"></div>
+        <div class="frame"><img src="assets/profile.webp" width="900" height="998" alt="Portrait of Durgasish Dalai" fetchpriority="high"></div>
+        <div class="chip-float a">99.9%+ uptime<small>critical workloads</small></div>
+        <div class="chip-float b">Bengaluru<small>open to relocate</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" style="position:relative;z-index:1">
+    <div class="wrap">
+      <div class="stat reveal"><b data-count="12" data-suffix=" yrs">0</b><span>running production platforms</span></div>
+      <div class="stat reveal" style="--d:.08s"><b data-count="300" data-suffix="+">0</b><span>global sites supported</span></div>
+      <div class="stat reveal" style="--d:.16s"><b data-count="99.9" data-suffix="%+" data-dec="1">0</b><span>uptime on critical workloads</span></div>
+      <div class="stat reveal" style="--d:.24s"><b data-count="60" data-prefix="~" data-suffix="%">0</b><span>toil reduction via automation</span></div>
+    </div>
+  </div>
+
+  <div class="marquee reveal" aria-hidden="true">
+    <div class="track" id="track"></div>
+  </div>
+
+  <section id="impact">
+    <div class="wrap">
+      <div class="kicker reveal">Selected impact</div>
+      <h2 class="reveal">Outcomes, <span class="grad">not just duties.</span></h2>
+      <p class="sub reveal">Migrations without downtime, latency that dropped, toil that disappeared.</p>
+      <div class="bento">
+        <div class="card feature s4 tall reveal">
+          <div class="big">Zero downtime</div>
+          <h3>Amazon MSK (Kafka) migration</h3>
+          <p>Core engineer on the on-prem to AWS "SKY" migration, delivering the Phase 1a common-pipeline move and a Kafka cluster migration with no business disruption. AWS-native services then improved performance and observability and lowered cost.</p>
+        </div>
+        <div class="card s2 reveal" style="--d:.08s"><div class="big">−40%</div><h3>Bigtable latency spikes</h3><p>Redesigned row keys to remove hotspotting and tuned autoscaling on 24/7 GCP Bigtable workloads.</p></div>
+        <div class="card s2 reveal" style="--d:.16s"><div class="big">−50%</div><h3>Manual config effort</h3><p>Ansible configuration management across 100+ Linux hosts.</p></div>
+        <div class="card s2 reveal"><div class="big">10+ hrs</div><h3>Saved every week</h3><p>Python and Bash automation, plus OS patching and key rotation at 100% SLA compliance.</p></div>
+        <div class="card s2 reveal" style="--d:.08s"><div class="big">0 outages</div><h3>Major upgrades</h3><p>Version upgrades of multi-node Kafka, Cloudera, Druid and Elasticsearch clusters with zero interruption.</p></div>
+        <div class="card s2 reveal" style="--d:.16s"><div class="big">AI + MCP</div><h3>Triage in plain language</h3><p>MCP servers connect AI assistants to job status, logs and monitoring.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="kicker reveal">Toolbox</div>
+      <h2 class="reveal">Skills that <span class="grad">keep it running.</span></h2>
+      <p class="sub reveal">What I work with day to day.</p>
+      <div class="skills">
+        <div class="card reveal"><h3>Reliability / SRE</h3><div class="chips"><span class="chip">SLI/SLO &amp; error budgets</span><span class="chip">Incident command &amp; RCA</span><span class="chip">On-call</span><span class="chip">Postmortems</span><span class="chip">Capacity planning</span><span class="chip">Disaster recovery</span><span class="chip">FinOps</span></div></div>
+        <div class="card reveal" style="--d:.06s"><h3>Cloud</h3><div class="chips"><span class="chip">AWS: EC2, S3, EKS, MSK, IAM, VPC, CloudWatch</span><span class="chip">GCP: Bigtable</span></div></div>
+        <div class="card reveal"><h3>Containers &amp; GitOps</h3><div class="chips"><span class="chip">Kubernetes</span><span class="chip">EKS</span><span class="chip">Helm</span><span class="chip">Docker</span><span class="chip">ArgoCD</span></div></div>
+        <div class="card reveal" style="--d:.06s"><h3>IaC &amp; Automation</h3><div class="chips"><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">Git</span></div></div>
+        <div class="card reveal"><h3>Observability</h3><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">ELK / Kibana</span><span class="chip">CloudWatch</span><span class="chip">AppDynamics</span></div></div>
+        <div class="card reveal" style="--d:.06s"><h3>CI/CD</h3><div class="chips"><span class="chip">Jenkins</span><span class="chip">RIO</span></div></div>
+        <div class="card reveal"><h3>Data platforms</h3><div class="chips"><span class="chip">Kafka / AWS MSK</span><span class="chip">Cloudera (HDFS, Hive, YARN)</span><span class="chip">HBase</span><span class="chip">Druid</span><span class="chip">Elasticsearch</span><span class="chip">Flink</span><span class="chip">Spark</span></div></div>
+        <div class="card reveal" style="--d:.06s"><h3>AI-assisted operations</h3><div class="chips"><span class="chip">Claude Code</span><span class="chip">MCP servers</span><span class="chip">LLM-assisted automation</span><span class="chip">Prompt engineering</span></div></div>
+        <div class="card reveal"><h3>Security</h3><div class="chips"><span class="chip">IAM</span><span class="chip">OIDC / OAuth2</span><span class="chip">Secrets management</span><span class="chip">Key rotation</span><span class="chip">Access control</span></div></div>
+        <div class="card reveal" style="--d:.06s"><h3>OS &amp; databases</h3><div class="chips"><span class="chip">Linux / Unix</span><span class="chip">Oracle DB</span><span class="chip">SQL</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="kicker reveal">Career</div>
+      <h2 class="reveal">Twelve years, <span class="grad">two chapters.</span></h2>
+      <p class="sub reveal">From e-commerce uptime at Lenovo to global manufacturing data platforms at Apple.</p>
+
+      <div class="timeline">
+        <div class="job card reveal">
+          <div class="when">FEB 2018 — PRESENT</div>
+          <h3>Principal DevOps Engineer</h3>
+          <div class="meta">Introlligent Solutions Pvt. Ltd. · Client: Apple India</div>
+
+          <h4>Reliability &amp; incident leadership</h4>
+          <ul>
+            <li>Own reliability of enterprise manufacturing data platforms serving <strong>300+ global production sites</strong>, sustaining <strong>99.9%+ uptime</strong>.</li>
+            <li>Primary incident commander for P1/P2 events across infrastructure, network, database and application teams; drive blameless postmortems and RCAs through to preventive fixes.</li>
+            <li>Defined and tracked SLIs/SLOs and error budgets so reliability trade-offs are made with data.</li>
+            <li>Run GCP Bigtable production workloads 24/7, cutting latency spikes by <strong>40%</strong>.</li>
+          </ul>
+          <h4>Cloud migration (SKY initiative)</h4>
+          <ul>
+            <li>Core engineer on the on-premises-to-AWS migration, delivering Phase 1a and a <strong>zero-downtime Amazon MSK (Kafka) migration</strong>.</li>
+            <li>Used AWS-native services to improve performance and observability and lower infrastructure cost.</li>
+          </ul>
+          <h4>Automation, IaC &amp; CI/CD</h4>
+          <ul>
+            <li>Ansible configuration management that cut manual effort by <strong>50%</strong> across 100+ Linux hosts.</li>
+            <li>Python and Bash automation saving <strong>10+ hours a week</strong>; automated OS patching and key rotation at 100% SLA compliance.</li>
+            <li>Built CI/CD pipelines on RIO across dev, test and production; adopted GitOps with ArgoCD on Kubernetes to reduce deployment errors and improve auditability.</li>
+          </ul>
+          <h4>AI-assisted operations</h4>
+          <ul>
+            <li>Build and use <strong>MCP servers</strong> that connect AI assistants to operational systems (job status, logs, monitoring) for plain-language triage.</li>
+            <li>Use Claude Code daily to write and review automation, runbooks and RCAs.</li>
+          </ul>
+          <h4>Data platform engineering</h4>
+          <ul>
+            <li>Led major-version upgrades of Kafka, Cloudera, Druid and Elasticsearch multi-node clusters with zero service interruption.</li>
+            <li>Executed large-scale node decommissioning and infrastructure relocation with zero service impact; used BLOB data analysis to retire legacy hosts and reduce cost.</li>
+            <li>Operate distributed workloads on Flink, Spark, Hive and YARN.</li>
+          </ul>
+          <h4>Leadership</h4>
+          <ul>
+            <li>Mentor junior and mid-level engineers through knowledge-transfer sessions and SOP walkthroughs.</li>
+            <li>Technical advisor to Engineering, SAP and Infrastructure teams.</li>
+          </ul>
+        </div>
+
+        <div class="job card reveal">
+          <div class="when">OCT 2013 — OCT 2017</div>
+          <h3>Technical Consultant</h3>
+          <div class="meta">Spectrum Consultant India · Client: JDA Software / Lenovo</div>
+          <ul>
+            <li>Supported Lenovo's global e-commerce ordering platform, holding <strong>99.9% uptime</strong> for high-volume transactional workloads.</li>
+            <li>Automated operational workflows with cron and shell scripts, improving team efficiency by <strong>60%</strong>.</li>
+            <li>Tuned Oracle database performance (queries, indexes, stored procedures) and secured credentials with Oracle Wallet.</li>
+            <li>Performed OS upgrades, database switchovers and environment refreshes under strict change control.</li>
+            <li>Monitored with AppDynamics, HP SiteScope and Control-M; decommissioned legacy systems to reclaim capacity.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="skills">
+        <div class="card reveal"><div class="big">5× Above &amp; Beyond</div><h3>Awards &amp; recognition</h3><p>2020, 2022, 2023, 2024, 2025</p></div>
+        <div class="card reveal" style="--d:.08s"><h3>Education &amp; certifications</h3><p>B.Tech, Information Technology: Jagannath Institute of Technology &amp; Management, Odisha (2007–2011)<br>Generative AI Mastermind, GrowthSchool<br><br>Languages: English, Hindi, Odia, Telugu</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="card cta-final reveal">
+        <div class="kicker">Let's talk</div>
+        <h2>Raise your <span class="grad">reliability bar.</span></h2>
+        <p class="sub">Open to senior SRE / DevOps roles, including relocation and globally distributed teams.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:durgasish.dalai@gmail.com">durgasish.dalai@gmail.com</a>
+          <a class="btn" href="https://linkedin.com/in/durgasishdalai" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="https://github.com/durgasishdalai" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Durgasish Dalai · Bengaluru, India</footer>
+
+<script>
+  const $ = (s, c = document) => c.querySelector(s);
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  $("#year").textContent = new Date().getFullYear();
+  $("#theme").onclick = () => {
+    const n = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+    document.documentElement.dataset.theme = n; localStorage.setItem("theme", n);
+  };
+
+  // scroll progress bar
+  addEventListener("scroll", () => {
+    const h = document.documentElement;
+    $("#progress").style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + "%";
+  }, { passive: true });
+
+  // tech marquee (duplicated for a seamless loop)
+  const tech = ["Kubernetes","Terraform","Ansible","AWS","GCP Bigtable","Kafka","ArgoCD","Prometheus","Grafana","Elasticsearch","Druid","Flink","Spark","Python","Bash","MCP","Claude Code","Helm","Docker","Jenkins"];
+  $("#track").innerHTML = [...tech, ...tech].map(t => `<span>${t}</span>`).join("");
+
+  // rotating role text
+  const roles = ["Senior Site Reliability Engineer","Platform & DevOps Engineer","Incident Commander","Builder of MCP servers"];
+  const typed = $("#typed");
+  if (reduce) typed.textContent = roles[0];
+  else {
+    let r = 0, c = 0, del = false;
+    (function tick() {
+      const w = roles[r];
+      typed.textContent = w.slice(0, c);
+      if (!del && c === w.length) { del = true; return setTimeout(tick, 1700); }
+      if (del && c === 0) { del = false; r = (r + 1) % roles.length; }
+      c += del ? -1 : 1;
+      setTimeout(tick, del ? 28 : 55);
+    })();
+  }
+
+  // reveal on scroll + count-up
+  const countUp = el => {
+    const end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0);
+    const pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
+    if (reduce) { el.textContent = pre + end.toFixed(dec) + suf; return; }
+    const t0 = performance.now(), dur = 1600;
+    (function step(now) {
+      const p = Math.min((now - t0) / dur, 1), e = 1 - Math.pow(1 - p, 4);
+      el.textContent = pre + (end * e).toFixed(dec) + suf;
+      if (p < 1) requestAnimationFrame(step);
+    })(t0);
+  };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add("in");
+    $$("[data-count]", e.target).forEach(countUp);
+    io.unobserve(e.target);
+  }), { threshold: .15 });
+  $$(".reveal").forEach(el => io.observe(el));
+
+  // card spotlight follows the cursor
+  $$(".card").forEach(c => c.addEventListener("pointermove", e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty("--mx", (e.clientX - r.left) + "px");
+    c.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }));
+
+  // subtle 3D tilt on the portrait
+  const photo = $("#photo"), frame = $(".frame", photo);
+  if (!reduce && matchMedia("(hover:hover)").matches) {
+    photo.addEventListener("pointermove", e => {
+      const r = photo.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      frame.style.transform = `perspective(900px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg) scale(1.02)`;
+    });
+    photo.addEventListener("pointerleave", () => frame.style.transform = "");
+  }
+</script>
+</body>
+</html>
