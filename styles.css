@@ -100,13 +100,14 @@ h1 { font-size: clamp(46px, 8vw, 92px); line-height: 1.02; font-weight: 700; let
 
 .photo { justify-self: center; width: 100%; max-width: 380px; position: relative; }
 .photo .ring {
-  position: absolute; inset: -3px; border-radius: 40px; background: conic-gradient(from 0deg, #2997ff, #bf5af2, #ff375f, #ff9f0a, #2997ff);
-  animation: spin 9s linear infinite; filter: blur(1px);
+  position: absolute; inset: 0; border-radius: 48px; transform: rotate(-11deg) scale(1.04);
+  background: linear-gradient(135deg, #ff375f 0%, #ff9f0a 38%, #bf5af2 70%, #2997ff 100%);
+  box-shadow: 0 30px 80px -20px rgba(191,90,242,.55); animation: sway 9s ease-in-out infinite;
 }
-.photo .glow { position: absolute; inset: 8%; background: var(--grad); filter: blur(60px); opacity: .55; border-radius: 50%; }
-@keyframes spin { to { transform: rotate(360deg); } }
-.photo .frame { position: relative; border-radius: 38px; overflow: hidden; background: var(--bg); transition: transform .5s var(--ease); transform-style: preserve-3d; }
-.photo img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: top; }
+.photo .glow { position: absolute; inset: 10%; background: var(--grad); filter: blur(70px); opacity: .5; border-radius: 50%; }
+@keyframes sway { 50% { transform: rotate(-6deg) scale(1.04); } }
+.photo .frame { position: relative; border-radius: 40px; box-shadow: 0 24px 60px -18px rgba(0,0,0,.6); overflow: hidden; background: var(--bg); transition: transform .5s var(--ease); transform-style: preserve-3d; }
+.photo img { display: block; width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; object-position: top; }
 .chip-float {
   position: absolute; padding: 10px 16px; font: 600 13px var(--font-text); border-radius: 16px; z-index: 3;
   background: var(--glass-strong); border: 1px solid var(--border); backdrop-filter: blur(20px); box-shadow: 0 12px 32px rgba(0,0,0,.3);
